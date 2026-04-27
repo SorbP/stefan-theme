@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Blå-Gul palett</title>
+<style>
+  body{background:#1C1C1C;font-family:monospace;padding:40px;color:#F2F2F2}
+  h1{color:#FAFA46} h2{color:#0078FA;margin-top:36px}
+  .grid{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+  .sw{width:115px}
+  .bl{height:100px;border-radius:6px 6px 0 0}
+  .lb{background:#2a2a2a;padding:8px;border-radius:0 0 6px 6px;font-size:11px;color:#aaa}
+  .pair{display:flex;margin:6px 0;border-radius:6px;overflow:hidden;height:50px}
+  .ph{flex:1}
+  .plbl{color:#666;font-size:11px;margin-top:10px;margin-bottom:2px}
+  .demo{background:#111;padding:20px;border-radius:8px;margin:20px 0;font-size:14px;line-height:2}
+</style></head><body>
+<h1>Blå-Gul palett — deuteranopi-optimal</h1>
+<p style="color:#888">Alla färger är antingen tydligt BLÅ eller tydligt VARM/GUL.</p>
+<h2>Alla 8 färger</h2>
+<div class="grid"><div class="sw"><div class="bl" style="background:#1C1C1C;border:1px solid #444;"></div><div class="lb">0: Black<br>#1C1C1C<br>MÖK L=0.01 S=0.01</div></div>
+<div class="sw"><div class="bl" style="background:#D25A00;"></div><div class="lb">1: Red<br>#D25A00<br>VARM L=0.33 S=0.00</div></div>
+<div class="sw"><div class="bl" style="background:#4682A0;"></div><div class="lb">2: Green<br>#4682A0<br>BLÅ L=0.15 S=0.32</div></div>
+<div class="sw"><div class="bl" style="background:#FAFA46;"></div><div class="lb">3: Yellow<br>#FAFA46<br>VARM L=1.05 S=0.06</div></div>
+<div class="sw"><div class="bl" style="background:#A0C8FA;"></div><div class="lb">4: Blue<br>#A0C8FA<br>BLÅ L=0.47 S=0.88</div></div>
+<div class="sw"><div class="bl" style="background:#DCBE46;"></div><div class="lb">5: Magenta<br>#DCBE46<br>VARM L=0.65 S=0.06</div></div>
+<div class="sw"><div class="bl" style="background:#0078FA;"></div><div class="lb">6: Cyan<br>#0078FA<br>BLÅ L=0.06 S=0.88</div></div>
+<div class="sw"><div class="bl" style="background:#FFFFFF;"></div><div class="lb">7: White<br>#FFFFFF<br>BLÅ L=1.03 S=0.92</div></div>
+</div>
+<h2>Terminaldemonstration</h2>
+<div class="demo">
+<span style="color:#FAFA46">warning</span>: low battery (15%)<br>
+<span style="color:#D25A00">error</span>: permission denied: /etc/shadow<br>
+<span style="color:#0078FA">✓</span> packages up to date<br>
+<span style="color:#A0C8FA">$</span> <span style="color:#DCBE46">git</span> diff HEAD<br>
+<span style="color:#4682A0">/home/sorbp/projects</span> <span style="color:#0078FA">on</span> <span style="color:#DCBE46">main ✓</span><br>
+<span style="color:#D25A00">-</span> removed line<br>
+<span style="color:#FAFA46">+</span> added line
+</div>
+<h2>Alla par sida vid sida</h2>
+<div class="plbl">0:Black vs 1:Red — avstånd 0.319</div>
+<div class="pair"><div class="ph" style="background:#1C1C1C"></div><div class="ph" style="background:#D25A00"></div></div>
+<div class="plbl">0:Black vs 2:Green — avstånd 0.343</div>
+<div class="pair"><div class="ph" style="background:#1C1C1C"></div><div class="ph" style="background:#4682A0"></div></div>
+<div class="plbl">0:Black vs 3:Yellow — avstånd 1.043</div>
+<div class="pair"><div class="ph" style="background:#1C1C1C"></div><div class="ph" style="background:#FAFA46"></div></div>
+<div class="plbl">0:Black vs 4:Blue — avstånd 0.982</div>
+<div class="pair"><div class="ph" style="background:#1C1C1C"></div><div class="ph" style="background:#A0C8FA"></div></div>
+<div class="plbl">0:Black vs 5:Magenta — avstånd 0.636</div>
+<div class="pair"><div class="ph" style="background:#1C1C1C"></div><div class="ph" style="background:#DCBE46"></div></div>
+<div class="plbl">0:Black vs 6:Cyan — avstånd 0.868</div>
+<div class="pair"><div class="ph" style="background:#1C1C1C"></div><div class="ph" style="background:#0078FA"></div></div>
+<div class="plbl">0:Black vs 7:White — avstånd 1.362</div>
+<div class="pair"><div class="ph" style="background:#1C1C1C"></div><div class="ph" style="background:#FFFFFF"></div></div>
+<div class="plbl">1:Red vs 2:Green — avstånd 0.368</div>
+<div class="pair"><div class="ph" style="background:#D25A00"></div><div class="ph" style="background:#4682A0"></div></div>
+<div class="plbl">1:Red vs 3:Yellow — avstånd 0.726</div>
+<div class="pair"><div class="ph" style="background:#D25A00"></div><div class="ph" style="background:#FAFA46"></div></div>
+<div class="plbl">1:Red vs 4:Blue — avstånd 0.889</div>
+<div class="pair"><div class="ph" style="background:#D25A00"></div><div class="ph" style="background:#A0C8FA"></div></div>
+<div class="plbl">1:Red vs 5:Magenta — avstånd 0.321</div>
+<div class="pair"><div class="ph" style="background:#D25A00"></div><div class="ph" style="background:#DCBE46"></div></div>
+<div class="plbl">1:Red vs 6:Cyan — avstånd 0.920</div>
+<div class="pair"><div class="ph" style="background:#D25A00"></div><div class="ph" style="background:#0078FA"></div></div>
+<div class="plbl">1:Red vs 7:White — avstånd 1.153</div>
+<div class="pair"><div class="ph" style="background:#D25A00"></div><div class="ph" style="background:#FFFFFF"></div></div>
+<div class="plbl">2:Green vs 3:Yellow — avstånd 0.939</div>
+<div class="pair"><div class="ph" style="background:#4682A0"></div><div class="ph" style="background:#FAFA46"></div></div>
+<div class="plbl">2:Green vs 4:Blue — avstånd 0.640</div>
+<div class="pair"><div class="ph" style="background:#4682A0"></div><div class="ph" style="background:#A0C8FA"></div></div>
+<div class="plbl">2:Green vs 5:Magenta — avstånd 0.559</div>
+<div class="pair"><div class="ph" style="background:#4682A0"></div><div class="ph" style="background:#DCBE46"></div></div>
+<div class="plbl">2:Green vs 6:Cyan — avstånd 0.564</div>
+<div class="pair"><div class="ph" style="background:#4682A0"></div><div class="ph" style="background:#0078FA"></div></div>
+<div class="plbl">2:Green vs 7:White — avstånd 1.057</div>
+<div class="pair"><div class="ph" style="background:#4682A0"></div><div class="ph" style="background:#FFFFFF"></div></div>
+<div class="plbl">3:Yellow vs 4:Blue — avstånd 1.007</div>
+<div class="pair"><div class="ph" style="background:#FAFA46"></div><div class="ph" style="background:#A0C8FA"></div></div>
+<div class="plbl">3:Yellow vs 5:Magenta — avstånd 0.408</div>
+<div class="pair"><div class="ph" style="background:#FAFA46"></div><div class="ph" style="background:#DCBE46"></div></div>
+<div class="plbl">3:Yellow vs 6:Cyan — avstånd 1.293</div>
+<div class="pair"><div class="ph" style="background:#FAFA46"></div><div class="ph" style="background:#0078FA"></div></div>
+<div class="plbl">3:Yellow vs 7:White — avstånd 0.862</div>
+<div class="pair"><div class="ph" style="background:#FAFA46"></div><div class="ph" style="background:#FFFFFF"></div></div>
+<div class="plbl">4:Blue vs 5:Magenta — avstånd 0.840</div>
+<div class="pair"><div class="ph" style="background:#A0C8FA"></div><div class="ph" style="background:#DCBE46"></div></div>
+<div class="plbl">4:Blue vs 6:Cyan — avstånd 0.416</div>
+<div class="pair"><div class="ph" style="background:#A0C8FA"></div><div class="ph" style="background:#0078FA"></div></div>
+<div class="plbl">4:Blue vs 7:White — avstånd 0.556</div>
+<div class="pair"><div class="ph" style="background:#A0C8FA"></div><div class="ph" style="background:#FFFFFF"></div></div>
+<div class="plbl">5:Magenta vs 6:Cyan — avstånd 1.012</div>
+<div class="pair"><div class="ph" style="background:#DCBE46"></div><div class="ph" style="background:#0078FA"></div></div>
+<div class="plbl">5:Magenta vs 7:White — avstånd 0.942</div>
+<div class="pair"><div class="ph" style="background:#DCBE46"></div><div class="ph" style="background:#FFFFFF"></div></div>
+<div class="plbl">6:Cyan vs 7:White — avstånd 0.972</div>
+<div class="pair"><div class="ph" style="background:#0078FA"></div><div class="ph" style="background:#FFFFFF"></div></div>
+
+</body></html>

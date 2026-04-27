@@ -1,0 +1,18 @@
+{
+  "name": "stefan-theme",
+  "publisher": "sorbp",
+  "displayName": "Stefan's Personalized Blue Yellow Colorblind Theme",
+  "description": "Stefan's personalized blue-yellow deuteranopia-optimized theme with true black background",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.0.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Stefan's Blue Yellow Colorblind Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/stefan-color-theme.json"
+      }
+    ]
+  }
+}
